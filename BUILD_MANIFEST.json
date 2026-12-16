@@ -1,0 +1,11 @@
+{
+  "node": "linker",
+  "repo": "Constellation25/linker",
+  "docker": "Dockerfile",
+  "vercel": "vercel.json",
+  "notebook": "notebooks/linker_aios.ipynb",
+  "canvas": "canvas.html",
+  "sponsorship": "sponsorship.html",
+  "files": 81,
+  "ts": "2026-12-16T12:58:17Z"
+}
